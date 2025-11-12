@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Homepage — User Registration Demo</title>
+  <style>
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      text-align: center; 
+      padding: 50px 20px;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .container {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      max-width: 600px;
+      width: 100%;
+    }
+    
+    h1 {
+      color: #2d3748;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+    
+    .intro-text {
+      color: #4a5568;
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 40px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .nav-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    
+    .btn { 
+      padding: 15px 30px; 
+      background: #2b6cb0; 
+      color: white; 
+      border-radius: 8px; 
+      text-decoration: none;
+      font-size: 1em;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      min-width: 120px;
+    }
+    
+    .btn:hover {
+      background: #2c5282;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(43, 108, 176, 0.4);
+    }
+    
+    .btn-secondary {
+      background: #38a169;
+    }
+    
+    .btn-secondary:hover {
+      background: #2f855a;
+      box-shadow: 0 5px 15px rgba(56, 161, 105, 0.4);
+    }
+    
+    .btn-tertiary {
+      background: #d53f8c;
+    }
+    
+    .btn-tertiary:hover {
+      background: #b83280;
+      box-shadow: 0 5px 15px rgba(213, 63, 140, 0.4);
+    }
+    
+    @media (max-width: 600px) {
+      .nav-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .btn {
+        width: 200px;
+      }
+      
+      h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Our Platform</h1>
+    <p class="intro-text">
+      Discover a seamless experience with our user-friendly platform. 
+      Join thousands of users who trust us for secure registration, 
+      easy access, and exceptional service. Get started today and 
+      explore all the features we have to offer.
+    </p>
+    <div class="nav-buttons">
+      <a href="{% url 'login' %}" class="btn">Login</a>
+      <a href="{% url 'aboutus' %}" class="btn btn-secondary">About Us</a>
+      <a href="{% url 'contactus' %}" class="btn btn-tertiary">Contact Us</a>
+    </div>
+  </div>
+</body>
+</html>
